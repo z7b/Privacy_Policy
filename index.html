@@ -183,7 +183,7 @@
     <div class="header">
         <h1>🔒 سياسة الخصوصية</h1>
         <div class="subtitle">تطبيق رتّب (Rattib) — مدير المهام اليومية الذكي</div>
-        <div class="date">آخر تحديث: 13 مايو 2026</div>
+        <div class="date">آخر تحديث: 22 يونيو 2026</div>
     </div>
 
     <div class="container">
@@ -203,15 +203,33 @@
 
             <div class="card">
                 <div class="card-title">📊 بيانات الصحة واللياقة <span class="badge">Health Connect</span></div>
-                <p>يتصل التطبيق ببروتوكول <strong>Health Connect</strong> (Android) للوصول إلى:</p>
+                <p>يتصل التطبيق ببروتوكول <strong>Health Connect</strong> (Android) للوصول إلى البيانات الصحية التالية، وتُعرض جميعها في قسم <strong>"النشاط والحركة"</strong> بلوحة التحكم الشخصية:</p>
                 <ul>
-                    <li><strong>الخطوات اليومية</strong> — لعرض نشاطك البدني</li>
-                    <li><strong>السعرات الحرارية المحروقة</strong> — لتتبع استهلاك الطاقة</li>
-                    <li><strong>المسافة المقطوعة</strong> — لقياس مسافة المشي/الجري</li>
+                    <li>
+                        <strong>الخطوات اليومية</strong> <span class="badge">READ_STEPS</span><br>
+                        قراءة عدد الخطوات اليومية وعرضها لمساعدتك في تتبع نشاطك البدني ضمن لوحة التحكم.
+                    </li>
+                    <li>
+                        <strong>السعرات الحرارية النشطة المحروقة</strong> <span class="badge">READ_ACTIVE_CALORIES_BURNED</span><br>
+                        قراءة السعرات المحروقة أثناء النشاط البدني الفعلي وعرضها داخل التطبيق فقط.
+                    </li>
+                    <li>
+                        <strong>إجمالي السعرات الحرارية المحروقة</strong> <span class="badge">READ_TOTAL_CALORIES_BURNED</span><br>
+                        قراءة إجمالي السعرات المحروقة يومياً (نشاط + أساسي) وعرضه لمساعدتك في مراقبة استهلاك الطاقة الكلي.
+                    </li>
+                    <li>
+                        <strong>بيانات التمارين الرياضية</strong> <span class="badge">READ_EXERCISE</span><br>
+                        قراءة جلسات التمرين المسجلة (نوع التمرين، المدة) وعرضها ضمن سجل نشاطك اليومي في التطبيق.
+                    </li>
+                    <li>
+                        <strong>المسافة المقطوعة</strong> <span class="badge">READ_DISTANCE</span><br>
+                        قراءة إجمالي المسافة المقطوعة يومياً (مشياً أو جرياً) وعرضها لمساعدتك في تتبع أهدافك الحركية.
+                    </li>
                 </ul>
-                <p><strong>الغرض:</strong> عرض هذه البيانات لك فقط داخل لوحة تحكم التطبيق لمساعدتك في تتبع أهدافك الصحية.</p>
+                <p><strong>الغرض الوحيد:</strong> عرض هذه البيانات لك حصراً داخل التطبيق لمساعدتك في متابعة أهدافك الصحية جنباً إلى جنب مع مهامك ومنتجيتك اليومية. يتم معالجة جميع البيانات محلياً على جهازك.</p>
                 <p>✅ <strong>لا يتم</strong> إرسال هذه البيانات إلى أي خادم خارجي أو طرف ثالث.</p>
-                <p>✅ <strong>لا يتم</strong> بيع أو مشاركة بيانات صحتك لأغراض إعلانية مطلقاً.</p>
+                <p>✅ <strong>لا يتم</strong> بيع أو مشاركة بيانات صحتك لأغراض إعلانية أو تجارية مطلقاً.</p>
+                <p>✅ يمكنك <strong>إلغاء هذه الأذونات</strong> في أي وقت من إعدادات Health Connect على جهازك.</p>
             </div>
 
             <div class="card">
@@ -254,7 +272,11 @@
             <h2>5. الأذونات المطلوبة</h2>
             <table>
                 <tr><th>الإذن</th><th>الغرض</th></tr>
-                <tr><td>Health Connect</td><td>قراءة بيانات الخطوات والسعرات الحرارية</td></tr>
+                <tr><td>READ_STEPS</td><td>قراءة وعرض الخطوات اليومية في لوحة النشاط</td></tr>
+                <tr><td>READ_ACTIVE_CALORIES_BURNED</td><td>قراءة وعرض السعرات الحرارية النشطة المحروقة</td></tr>
+                <tr><td>READ_TOTAL_CALORIES_BURNED</td><td>قراءة وعرض إجمالي السعرات الحرارية المحروقة يومياً</td></tr>
+                <tr><td>READ_EXERCISE</td><td>قراءة وعرض جلسات التمرين المسجلة</td></tr>
+                <tr><td>READ_DISTANCE</td><td>قراءة وعرض المسافة الإجمالية المقطوعة يومياً</td></tr>
                 <tr><td>البصمة / الوجه</td><td>قفل التطبيق (اختياري)</td></tr>
                 <tr><td>الإشعارات</td><td>تذكيرات المهام والمواعيد</td></tr>
                 <tr><td>التخزين</td><td>استيراد ملفات PDF للقراءة</td></tr>
@@ -303,15 +325,33 @@
 
             <div class="card">
                 <div class="card-title">📊 Health & Fitness Data <span class="badge">Health Connect</span></div>
-                <p>The app connects to <strong>Health Connect</strong> (Android) to access:</p>
+                <p>The app connects to <strong>Health Connect</strong> (Android) to access the following health data, all of which is displayed in the dedicated <strong>"Activity & Movement"</strong> section of the personal dashboard:</p>
                 <ul>
-                    <li><strong>Daily Steps</strong> — to display your physical activity</li>
-                    <li><strong>Calories Burned</strong> — to track energy expenditure</li>
-                    <li><strong>Distance Traveled</strong> — to measure walking/running distance</li>
+                    <li>
+                        <strong>Daily Steps</strong> <span class="badge">READ_STEPS</span><br>
+                        Reads daily step count and displays it to help you monitor your physical activity within the dashboard.
+                    </li>
+                    <li>
+                        <strong>Active Calories Burned</strong> <span class="badge">READ_ACTIVE_CALORIES_BURNED</span><br>
+                        Reads calories burned during physical activity sessions and displays them inside the app only.
+                    </li>
+                    <li>
+                        <strong>Total Calories Burned</strong> <span class="badge">READ_TOTAL_CALORIES_BURNED</span><br>
+                        Reads total daily calories burned (active + basal) and displays them to help you monitor overall energy expenditure.
+                    </li>
+                    <li>
+                        <strong>Exercise Sessions</strong> <span class="badge">READ_EXERCISE</span><br>
+                        Reads recorded exercise sessions (type, duration) and displays them within your daily activity log in the app.
+                    </li>
+                    <li>
+                        <strong>Distance Traveled</strong> <span class="badge">READ_DISTANCE</span><br>
+                        Reads total daily distance traveled (walking or running) and displays it to help you track your movement goals.
+                    </li>
                 </ul>
-                <p><strong>Purpose:</strong> To display this data to you within the app's dashboard to help you track your health goals.</p>
+                <p><strong>Sole Purpose:</strong> To display this data exclusively within the app to help you track your health goals alongside your daily tasks and productivity. All data is processed locally on your device.</p>
                 <p>✅ This data is <strong>never</strong> sent to any external server or third party.</p>
-                <p>✅ Your health data is <strong>never</strong> sold or shared for advertising purposes.</p>
+                <p>✅ Your health data is <strong>never</strong> sold or shared for advertising or commercial purposes.</p>
+                <p>✅ You can <strong>revoke these permissions</strong> at any time from Health Connect settings on your device.</p>
             </div>
 
             <div class="card">
@@ -354,7 +394,11 @@
             <h2>5. Permissions Required</h2>
             <table>
                 <tr><th>Permission</th><th>Purpose</th></tr>
-                <tr><td>Health Connect</td><td>Read steps and calorie data</td></tr>
+                <tr><td>READ_STEPS</td><td>Read and display daily step count in the Activity dashboard</td></tr>
+                <tr><td>READ_ACTIVE_CALORIES_BURNED</td><td>Read and display active calories burned during physical activity</td></tr>
+                <tr><td>READ_TOTAL_CALORIES_BURNED</td><td>Read and display total daily calories burned</td></tr>
+                <tr><td>READ_EXERCISE</td><td>Read and display recorded exercise sessions</td></tr>
+                <tr><td>READ_DISTANCE</td><td>Read and display total daily distance traveled</td></tr>
                 <tr><td>Fingerprint / Face</td><td>App lock (optional)</td></tr>
                 <tr><td>Notifications</td><td>Task and appointment reminders</td></tr>
                 <tr><td>Storage</td><td>Import PDF files for reading</td></tr>
